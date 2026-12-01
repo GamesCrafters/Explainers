@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game>
+    <name>Kani Nari Ebi</name>
+    <code>kaninariebi</code>
+    <history/>
+    <board>Kani Nari Ebi is a two-player strategy game featuring Crabs and Shrimps. The game has four variants with different board sizes and Bond rules.</board>
+    <pieces><![CDATA[
+- **Crab:** Moves horizontally any number of empty squares, without jumping over other pieces.
+- **Shrimp:** Moves exactly one square diagonally into an empty space.
+]]></pieces>
+    <tomove>Select one of your pieces and move it to a legal empty square according to its movement rules. Resolve any Sea Current, Promotion, and Capture, followed by an optional Bond bonus movement if eligible.</tomove>
+    <towin><![CDATA[
+Win by achieving any one of the following:
+
+1. **Promotion Victory:** Have at least three friendly Shrimps on the board, or two in the 3×5 variants.
+2. **Capture Victory:** Capture at least three opposing pieces, or two in the 3×5 variants.
+3. **Blockade Victory:** Leave your opponent with no legal normal moves.
+
+The first player to achieve any of these conditions wins!
+]]></towin>
+    <rules><![CDATA[
+### Game Variants
+
+The game features four variants. All other gameplay mechanics remain the same.
+
+| Variant | Bond Type | Shrimps to Win | Captures to Win |
+| --- | --- | ---: | ---: |
+| Regular | Same Type | 3 | 3 |
+| 3×5 | Same Type | 2 | 2 |
+| Combine 3×5 | Mixed Type | 2 | 2 |
+| Combine | Mixed Type | 3 | 3 |
+
+- **Same-Type Bond:** Only friendly pieces of the same type can form a Bond.
+- **Mixed-Type Bond:** Friendly Crabs and Shrimps can form a Bond together.
+
+### Turn Sequence
+
+**1. Normal Movement**
+
+Select one of your pieces and move it to a legal empty square according to its movement rules.
+
+**2. Sea Current**
+
+If your piece lands in the center column, you must choose **Up** or **Down**. The current carries your piece as far as possible in that direction until it reaches another piece or the edge of the board.
+
+You must select a direction even if the piece cannot move any farther.
+
+**3. Promotion**
+
+If a Crab reaches the opponent's home column, you may choose to promote it into a Shrimp or leave it as a Crab.
+
+**4. Capture**
+
+After movement, current, and promotion are resolved, any continuous line of opposing pieces trapped between the moved piece and another friendly piece is captured.
+
+Captures work horizontally and vertically, and multiple pieces can be captured simultaneously.
+
+**5. Bond Bonus Movement (Optional)**
+
+If the moved piece is orthogonally connected to at least one eligible friendly piece, a Bond is formed.
+
+Bond eligibility depends on the selected variant:
+
+- **Regular and 3×5:** Only friendly pieces of the same type can form a Bond.
+- **Combine and Combine 3×5:** Friendly pieces can form a Bond regardless of their type.
+
+You may then select any piece in that connected group and move it exactly one square diagonally into an empty space, regardless of its normal movement rules.
+
+The Bond movement follows the same resolution sequence:
+
+- Sea Current (if applicable)
+- Promotion (if applicable)
+- Capture
+
+You may also choose to end your turn without using the Bond bonus.
+
+If your main move already achieves victory, the game ends immediately without a Bond move.
+]]></rules>
+    <strategies/>
+    <variants>
+        <variant>
+            <name>3x5</name>
+            <description>A 3x5 board.</description>
+        </variant>
+        <variant>
+            <name>4x5</name>
+            <description>A 4x5 board.</description>
+        </variant>
+        <variant>
+            <name>5x3</name>
+            <description>A 5x3board.</description>
+        </variant>
+        <variant>
+            <name>Mixed Bonding</name>
+            <description>Allow for bond moves when a shrimp/crab of the same team are adjacent rather than just shrimp/shrimp or crab/crab.</description>
+        </variant>
+    <variants/>
+    <alternates/>
+    <pictures/>
+    <references/>
+    <links>
+        <link>
+        <url>https://en.boardgamearena.com/gamepanel?game=kaninariebi</url>
+        <description>Kani Nari Ebi Source</description>
+        </link>
+    <links/>
+    <gamescrafters>
+        <gamescrafter>Alexander Hao-Jia Du (Backend, GamesmanUni GUI Design &amp; Implementation)</gamescrafter>
+        <gamescrafter>Jordan Velasco(Backend, GamesmanUni GUI Design &amp; Implementation)</gamescrafter>
+        <gamescrafter>Ryan Hpay Lee (Solving, Mentor)</gamescrafter>
+    <gamescrafters/>
+</game>
