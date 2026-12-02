@@ -30,6 +30,10 @@
             <name>4x5</name>
             <description>A 4x5 board.</description>
         </variant>
+        <variant>
+            <name>5x5</name>
+            <description>A 5x5 board with the center square left empty.</description>
+        </variant>
     </variants>
     <alternates/>
     <pictures/>
