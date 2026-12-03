@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game>
+    <name>boop</name>
+    <code>boop</code>
+    <history>Boop is a two-player abstract strategy game about cats jumping on a bed. Players place kittens, push ("boop") nearby pieces around, and grow kittens into cats.</history>
+    <board/>
+    <pieces/>
+    <tomove/>
+    <towin/>
+    <rules>Players take turns placing a piece from their supply onto an empty square.[br]The placed piece boops all adjacent pieces one square away unless they are blocked. Kittens cannot boop cats.[br]Pieces pushed off the board return to their owner's supply.[br]Graduation: if, after booping, you have three of your own pieces in a row (any mix of kittens and cats), remove those three pieces from the board and put three cats into your supply.[br]If all three of your pieces are on the board, you may instead graduate any one of them, which returns it to your supply as a cat.[br]If more than one graduation is possible, you choose which one.[br]You win by having three cats in a row, or all three of your pieces on the board as cats.</rules>
+    <strategies/>
+    <variants>
+        <variant>
+            <name>4 x 4</name>
+            <description>A smaller version of Boop played on a 4 x 4 board with 3 pieces per player, instead of the original 6 x 6 board with 8 pieces.</description>
+        </variant>
+    </variants>
+    <alternates/>
+    <pictures/>
+    <references/>
+    <links/>
+    <gamescrafters>
+        <gamescrafter>Hamza Zafer(Backend)</gamescrafter>
+        <gamescrafter>Farhad Sofizada(Backend)</gamescrafter>
+    </gamescrafters>
+</game>
