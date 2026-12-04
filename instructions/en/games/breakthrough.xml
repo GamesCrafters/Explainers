@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game>
+    <name>Breakthrough</name>
+    <code>breakthrough</code>
+    <history>Invented by Dan Troyka in 2000 for a 7x7 board, Breakthrough won the 2001 8x8 Game Design Competition and works on boards of any size.</history>
+    <board>A rectangular grid. GamesCrafters solves boards with 3 to 10 rows and 2 to 5 columns.</board>
+    <pieces>Yellow and blue pawns. Each player starts with one or more full rows on their side.</pieces>
+    <tomove>Yellow moves first. Move one pawn one square forward, straight or diagonally, into an empty square. Capture by moving diagonally forward onto an opponent's pawn.</tomove>
+    <towin>Reach the opponent's back row first, or capture all of the opponent's pawns.</towin>
+    <rules>Pawns only move forward, so there are no ties. Capturing is never required, and you cannot capture straight ahead.</rules>
+    <strategies>
+        <strategy>
+            <name>Don't Step Into a Capture</name>
+            <description>A pawn that moves where an enemy pawn can reach diagonally can be taken. On small boards, the first player often has no safe move and loses.</description>
+        </strategy>
+        <strategy>
+            <name>Guard Your Back Row</name>
+            <description>Keep a few pawns home as long as you can. One enemy pawn that breaks through is hard to stop.</description>
+        </strategy>
+    </strategies>
+    <variants>
+        <variant>
+            <name>1 Row of Pawns</name>
+            <description>Boards with 3 to 10 rows and 2 to 5 columns.</description>
+        </variant>
+        <variant>
+            <name>2 Rows of Pawns</name>
+            <description>Like the original game, on boards with 5 to 10 rows and 2 to 5 columns.</description>
+        </variant>
+        <variant>
+            <name>3 Rows of Pawns</name>
+            <description>Boards with 7 to 10 rows and 2 to 3 columns.</description>
+        </variant>
+        <variant>
+            <name>4 Rows of Pawns</name>
+            <description>Boards with 9 to 10 rows and 2 columns.</description>
+        </variant>
+    </variants>
+    <alternates/>
+    <pictures/>
+    <references>
+        <reference>Handscomb, Kerry. "8x8 Game Design Competition: The Winning Game: Breakthrough." Abstract Games Magazine, Issue 7, Autumn 2001.</reference>
+        <reference>Wikipedia contributors. "Breakthrough (board game)." Wikipedia.</reference>
+    </references>
+    <links>
+        <link>
+            <url>https://en.wikipedia.org/wiki/Breakthrough_(board_game)</url>
+            <description>Breakthrough Wikipedia page</description>
+        </link>
+        <link>
+            <url>https://jpneto.github.io/world_abstract_games/rognlie/breakthrough.html</url>
+            <description>Breakthrough rules by Dan Troyka</description>
+        </link>
+    </links>
+    <gamescrafters>
+        <gamescrafter>Kelvin Ortiz (Backend, Solving)</gamescrafter>
+    </gamescrafters>
+</game>
