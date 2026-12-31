@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game>
+    <name>Onitama</name>
+    <code>onitama</code>
+    <history>Onitama was designed by Shimpei Sato and first published in 2014. The original is played on a 5x5 board, with five cards drawn at random from a deck of 16. GamesCrafters solves smaller boards with a fixed set of five cards.</history>
+    <board>A grid of 3 or 4 columns and 4 rows, with card slots beside it. The colored square in each player's back row is that player's temple, where their master starts.</board>
+    <pieces>Each player has one master (the king) and a row of students (the pawns), two on the 3x4 board and three on the 4x4 board. Blue starts at the bottom and Red at the top.[br]There are five move cards: Horse, Goose, Elephant, Mantis and Rat. Each player holds two, and the fifth waits beside the board for the player whose turn it is.</pieces>
+    <tomove>Blue moves first. Click one of your two cards, then click an arrow to move one of your pieces. On a card, the dark square is your piece and the green squares are where it can go. Red's cards are drawn upside down, because Red plays from the other side.[br]After you move, the card you used waits for your opponent, and you pick up the card that was waiting for you.</tomove>
+    <towin>Capture the opponent's master, or move your own master onto the opponent's temple.</towin>
+    <rules>Masters and students move the same way. Any piece can use any card you hold.[br]Pieces jump straight to their square, so nothing blocks them. You capture an opponent's piece by landing on it, and you cannot land on your own piece.[br]If none of your pieces can move, you must still give up a card. Click the card to pass it to your opponent.</rules>
+    <strategies>
+        <strategy>
+            <name>Read All Five Cards</name>
+            <description>Nothing is hidden. Check your opponent's two cards before you move, so you know which squares they can reach next.</description>
+        </strategy>
+        <strategy>
+            <name>Watch What You Give Away</name>
+            <description>The card you play goes to your opponent. They can't use it on their next turn, but they can on the turn after that.</description>
+        </strategy>
+        <strategy>
+            <name>Guard Your Temple</name>
+            <description>You can win by capturing or by reaching the temple. Threatening both at once is hard to stop.</description>
+        </strategy>
+    </strategies>
+    <variants>
+        <variant>
+            <name>3x4</name>
+            <description>3 columns and 4 rows, with two students each.</description>
+        </variant>
+        <variant>
+            <name>4x4</name>
+            <description>4 columns and 4 rows, with three students each and the same cards as 3x4.</description>
+        </variant>
+    </variants>
+    <alternates/>
+    <pictures/>
+    <references>
+        <reference>Wikipedia contributors. "Onitama." Wikipedia.</reference>
+    </references>
+    <links>
+        <link>
+            <url>https://en.wikipedia.org/wiki/Onitama</url>
+            <description>Onitama Wikipedia page</description>
+        </link>
+        <link>
+            <url>https://boardgamegeek.com/boardgame/160477/onitama</url>
+            <description>Onitama on BoardGameGeek</description>
+        </link>
+    </links>
+    <gamescrafters>
+        <gamescrafter>Jonathan Cao</gamescrafter>
+        <gamescrafter>Laurier You Le Ke</gamescrafter>
+        <gamescrafter>Allena Oglivie (Instructions)</gamescrafter>
+    </gamescrafters>
+</game>
