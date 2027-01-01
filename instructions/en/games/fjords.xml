@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<game>
+  <name>Fjords</name>
+  <code>fjords</code>
+  <history>Fjords is a two-player tile-laying board game designed by Franz-Benno Delonge and first published by Hans im Glück in 2005; Grail Games later published a new edition. The full game has two phases: in the first, players build the landscape from hexagonal tiles and place their starting pieces; in the second, they race to claim the land around those pieces. GamesmanUni models the second phase on its own, as a combinatorial game, following Kyle Burke's "Fjords (Second Phase)" in his collection of combinatorial games.</history>
+  <board>Fjords is played on a triangular grid of vertices joined by edges. Some edges have been removed, so the board has gaps, inlets and dead ends (the fjords). Players may only move along the edges that remain. The Regular variant uses a fixed 5 by 5 board:[img src="board.svg" alt="The Regular Fjords board" width="330" height="268"]</board>
+  <pieces>Each player colors vertices: Player 1 is Blue and Player 2 is Red. The game starts with four Blue and four Red vertices already on the board (left over from the first phase of the full game). Every other vertex starts uncolored.</pieces>
+  <tomove>Blue moves first, and the players then alternate. On your turn, choose an uncolored vertex that is joined by an edge to a vertex of your own color, and color it with your color. Once a vertex is colored it never changes.</tomove>
+  <towin>The game ends when the player to move has no uncolored vertex next to one of their own. That player loses. There are no ties.</towin>
+  <rules>You must move if you can: you cannot pass.[br]In the picture below it is Blue's turn on the Regular board. The circled vertices are Blue's legal moves: every uncolored vertex that touches a blue vertex.[img src="moves.svg" alt="Blue's legal first moves on the Regular board" width="330" height="268"]Coloring a vertex both claims land for you and blocks your opponent from spreading through it, so the game is a race to wall off territory before the other player does.</rules>
+  <strategies>
+    <strategy>
+      <name>Block before you expand</name>
+      <description>A vertex that both players can reach is worth more than one only you can reach: take the contested vertices first and leave your private territory for later, since your opponent can never take it from you.</description>
+    </strategy>
+    <strategy>
+      <name>Count your safe moves</name>
+      <description>Near the end of the game, the regions each player has sealed off decide the winner. The player with more moves left in their own sealed-off regions wins, so try to cut your opponent off from large open areas.</description>
+    </strategy>
+    <strategy>
+      <name>Who wins with perfect play?</name>
+      <description>GamesCrafters solved every variant. On the Regular board, Blue (the first player) wins with perfect play, and the game lasts 17 moves. Of the 50 Random boards, Blue wins 29 and Red wins 21.</description>
+    </strategy>
+  </strategies>
+  <variants>
+    <variant>
+      <name>Regular</name>
+      <description>A fixed 5 by 5 board with four Blue and four Red starting vertices.</description>
+    </variant>
+    <variant>
+      <name>Random</name>
+      <description>Every new game deals one of 50 random 5 by 5 boards, generated the same way as Kyle Burke's online version: edges are carved out of a full triangular grid while keeping the board connected, then the starting vertices are placed. Press New board to get a different one without reloading the page.</description>
+    </variant>
+  </variants>
+  <alternates/>
+  <pictures/>
+  <references>
+    <reference>Delonge, Franz-Benno. Fjords. Hans im Glück, 2005.</reference>
+    <reference>Burke, Kyle. "Fjords (Second Phase)." Combinatorial Games. https://kyleburke.info/DB/combGames/fjords.html</reference>
+  </references>
+  <links>
+    <link>
+      <url>https://kyleburke.info/DB/combGames/fjords.html</url>
+      <description>Kyle Burke's playable Fjords (Second Phase), with boards of any size</description>
+    </link>
+  </links>
+  <gamescrafters>
+    <gamescrafter>Rikhil Kokal</gamescrafter>
+    <gamescrafter>Tracy Yang</gamescrafter>
+    <gamescrafter>Kelvin Ortiz (Mentor)</gamescrafter>
+  </gamescrafters>
+</game>
